@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NowHere Note</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="note-shell" data-color="sun">
+      <header class="titlebar">
+        <input class="title-input" id="title" aria-label="标题" maxlength="60" />
+        <nav class="window-actions" aria-label="便笺操作">
+          <button class="icon-button" id="newNote" title="新建便笺" aria-label="新建便笺">+</button>
+          <button class="icon-button active" id="pin" title="取消置顶" aria-label="置顶">⌖</button>
+          <button class="icon-button danger" id="delete" title="删除便笺" aria-label="删除便笺">×</button>
+        </nav>
+      </header>
+
+      <section class="palette" aria-label="颜色">
+        <button class="swatch" data-color="sun" title="暖黄" aria-label="暖黄"></button>
+        <button class="swatch" data-color="mint" title="薄荷" aria-label="薄荷"></button>
+        <button class="swatch" data-color="sky" title="天蓝" aria-label="天蓝"></button>
+        <button class="swatch" data-color="rose" title="浅粉" aria-label="浅粉"></button>
+        <button class="swatch" data-color="paper" title="纸白" aria-label="纸白"></button>
+      </section>
+
+      <textarea id="body" class="body-input" aria-label="正文" placeholder="写下此刻想到的事..."></textarea>
+
+      <section class="checklist" aria-label="任务清单">
+        <div id="items" class="items"></div>
+        <form id="addItem" class="add-item">
+          <input id="itemText" type="text" autocomplete="off" placeholder="添加待办" aria-label="添加待办" />
+          <button class="add-button" type="submit" title="添加" aria-label="添加">+</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "nowhere-sticky-notes",
+  "version": "0.1.0",
+  "description": "A tiny desktop sticky notes app for ideas, checklists, and quick thoughts.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [
+    "sticky-notes",
+    "desktop",
+    "electron"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^39.2.7"
+  }
+}
